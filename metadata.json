@@ -1,0 +1,8 @@
+{
+  "name": "Remix VolRegime Research Lab — QRD 2027",
+  "description": "Interactive quantitative finance research development environment for regime-adaptive volatility forecasting, selective forgetting, literature review, and reproducible empirical tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
